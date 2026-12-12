@@ -4,17 +4,17 @@
     "schema-version": "1.19.0",
     "install": {
       "adl": {
-        "flake": "github:inference-gateway/adl-cli/v0.68.11"
+        "flake": "github:inference-gateway/adl-cli/v0.68.13"
       },
       "claude-code": {
         "pkg-path": "claude-code",
         "pkg-group": "common",
-        "version": "^2.1.332"
+        "version": "^2.1.336"
       },
       "docker": {
         "pkg-path": "docker",
         "pkg-group": "common",
-        "version": "^29.9.3"
+        "version": "^29.10.1"
       },
       "git": {
         "pkg-path": "git",
@@ -36,7 +36,7 @@
         "version": "^2.15.0"
       },
       "infer": {
-        "flake": "github:inference-gateway/cli/v0.270.0"
+        "flake": "github:inference-gateway/cli/v0.275.1"
       }
     },
     "hook": {
@@ -138,28 +138,28 @@
     {
       "attr_path": "claude-code",
       "broken": false,
-      "derivation": "/nix/store/ss455ih89kp8j2icz3ygr2w0hx0za3sm-claude-code-2.1.332.drv",
+      "derivation": "/nix/store/srwipqki9wvvby04idv3qd2nlfp31yk9-claude-code-2.1.336.drv",
       "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster",
       "install_id": "claude-code",
       "license": "Unfree",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "claude-code-2.1.332",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "claude-code-2.1.336",
       "pname": "claude-code",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T05:47:49.934154Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.529729Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": true,
-      "version": "2.1.332",
+      "version": "2.1.336",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/aw67in2lm5ik067142pifrlkqqzvq3d7-claude-code-2.1.332"
+        "out": "/nix/store/y7kajww69m7x0jxcsysj00rylxn53m68-claude-code-2.1.336"
       },
       "system": "aarch64-darwin",
       "group": "common",
@@ -168,28 +168,28 @@
     {
       "attr_path": "claude-code",
       "broken": false,
-      "derivation": "/nix/store/h9na1l2w1717p5xq2kmbjza6dpb7y811-claude-code-2.1.332.drv",
+      "derivation": "/nix/store/zilgjlapzc4d9m7jaahxyr9cnihqw91i-claude-code-2.1.336.drv",
       "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster",
       "install_id": "claude-code",
       "license": "Unfree",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "claude-code-2.1.332",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "claude-code-2.1.336",
       "pname": "claude-code",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:15:07.133495Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.942589Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": true,
-      "version": "2.1.332",
+      "version": "2.1.336",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/jjh30806pw19g02fz9qqgynj8h57rs3g-claude-code-2.1.332"
+        "out": "/nix/store/9w5s731yggj6n031dkdim2yfvmzbwyjb-claude-code-2.1.336"
       },
       "system": "aarch64-linux",
       "group": "common",
@@ -198,28 +198,28 @@
     {
       "attr_path": "claude-code",
       "broken": false,
-      "derivation": "/nix/store/k35y4xr0nk94hn0bkq4s7psjdp33ccmd-claude-code-2.1.332.drv",
+      "derivation": "/nix/store/b38ckx44bs1ma7qchi1qb7d5y46xc6p0-claude-code-2.1.336.drv",
       "description": "Agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster",
       "install_id": "claude-code",
       "license": "Unfree",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "claude-code-2.1.332",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "claude-code-2.1.336",
       "pname": "claude-code",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:43:40.101977Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.477009Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": true,
-      "version": "2.1.332",
+      "version": "2.1.336",
       "outputs_to_install": [
         "out"
       ],
       "outputs": {
-        "out": "/nix/store/pf3k881ck3v1r2sbk270yw1x4n0b7fir-claude-code-2.1.332"
+        "out": "/nix/store/hmc12fb6rn94n3j38iix3ddf04wwa5nf-claude-code-2.1.336"
       },
       "system": "x86_64-linux",
       "group": "common",
@@ -228,30 +228,30 @@
     {
       "attr_path": "docker",
       "broken": false,
-      "derivation": "/nix/store/sl2hlr4cdfbp6dyrprbyii7ra3myhvd4-docker-29.9.3.drv",
+      "derivation": "/nix/store/h45ijf24kmcwswpk5nc6x2l4x2r4gk9l-docker-29.10.1.drv",
       "description": "Open source project to pack, ship and run any application as a lightweight container",
       "install_id": "docker",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "docker-29.9.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "docker-29.10.1",
       "pname": "docker",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T05:47:49.938988Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.549003Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
-      "version": "29.9.3",
+      "version": "29.10.1",
       "outputs_to_install": [
         "man",
         "out"
       ],
       "outputs": {
-        "man": "/nix/store/v9j8lamymxbnywilp9kj15yaaa8w1bkj-docker-29.9.3-man",
-        "out": "/nix/store/zvi0ydn3wai21j7s0lf8nrc7g79gzrk7-docker-29.9.3"
+        "man": "/nix/store/nsz10mi651sdlfdc106qiwzr9n88fw2z-docker-29.10.1-man",
+        "out": "/nix/store/zchcscjxa1q5ihfrw2xs1yl0k4jx2rwv-docker-29.10.1"
       },
       "system": "aarch64-darwin",
       "group": "common",
@@ -260,30 +260,30 @@
     {
       "attr_path": "docker",
       "broken": false,
-      "derivation": "/nix/store/kx83ikw4xq1wjlq7ikd1l0q55bzbzg75-docker-29.9.3.drv",
+      "derivation": "/nix/store/s6y3415z6z7rj4nj4hrhn2r0x2ql5kq2-docker-29.10.1.drv",
       "description": "Open source project to pack, ship and run any application as a lightweight container",
       "install_id": "docker",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "docker-29.9.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "docker-29.10.1",
       "pname": "docker",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:15:07.186235Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.952620Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
-      "version": "29.9.3",
+      "version": "29.10.1",
       "outputs_to_install": [
         "man",
         "out"
       ],
       "outputs": {
-        "man": "/nix/store/h2xdff4lz5vxwisrfsgi5pc51j3w7qh2-docker-29.9.3-man",
-        "out": "/nix/store/bsdvazs0w3h9w4s17yb52300far64524-docker-29.9.3"
+        "man": "/nix/store/mvhj1k8zbiqlzzm6irmrr5067h5bk5g3-docker-29.10.1-man",
+        "out": "/nix/store/aifssd1zs1597z03cfj77hy9z2kd20zr-docker-29.10.1"
       },
       "system": "aarch64-linux",
       "group": "common",
@@ -292,30 +292,30 @@
     {
       "attr_path": "docker",
       "broken": false,
-      "derivation": "/nix/store/kzmnam8gj784bxy15w4s7bc94babr3df-docker-29.9.3.drv",
+      "derivation": "/nix/store/acmvj3prxc8wiggnpsp2r87mfxxvjc5c-docker-29.10.1.drv",
       "description": "Open source project to pack, ship and run any application as a lightweight container",
       "install_id": "docker",
       "license": "Apache-2.0",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "name": "docker-29.9.3",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
+      "name": "docker-29.10.1",
       "pname": "docker",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:43:40.108442Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.485183Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
-      "version": "29.9.3",
+      "version": "29.10.1",
       "outputs_to_install": [
         "man",
         "out"
       ],
       "outputs": {
-        "man": "/nix/store/67rhzaxc2x8gbkx1crwilfzr1whvznyq-docker-29.9.3-man",
-        "out": "/nix/store/d2jnbgqf1w31h541svamcf1zqbmh69wj-docker-29.9.3"
+        "man": "/nix/store/7dp1f41c61vqniai60jyvpzh8hh0xxad-docker-29.10.1-man",
+        "out": "/nix/store/4kqb5ja1kriiahnf731f6pgjv0ckry1a-docker-29.10.1"
       },
       "system": "x86_64-linux",
       "group": "common",
@@ -328,20 +328,21 @@
       "description": "Distributed version control system",
       "install_id": "git",
       "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "git-2.56.1",
       "pname": "git",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T05:47:49.951988Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.562047Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.56.1",
       "outputs_to_install": [
+        "out",
         "out",
         "out"
       ],
@@ -360,20 +361,21 @@
       "description": "Distributed version control system",
       "install_id": "git",
       "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "git-2.56.1",
       "pname": "git",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:15:07.198233Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.974168Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.56.1",
       "outputs_to_install": [
+        "out",
         "out"
       ],
       "outputs": {
@@ -392,20 +394,21 @@
       "description": "Distributed version control system",
       "install_id": "git",
       "license": "GPL-2.0-only",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "git-2.56.1",
       "pname": "git",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:43:40.136677Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.496908Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.56.1",
       "outputs_to_install": [
+        "out",
         "out"
       ],
       "outputs": {
@@ -424,16 +427,16 @@
       "description": "Task runner / simpler Make alternative written in Go",
       "install_id": "go-task",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "go-task-3.53.1",
       "pname": "go-task",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T05:47:49.953934Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.567344Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "3.53.1",
@@ -454,16 +457,16 @@
       "description": "Task runner / simpler Make alternative written in Go",
       "install_id": "go-task",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "go-task-3.53.1",
       "pname": "go-task",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:15:07.206460Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.982324Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "3.53.1",
@@ -484,16 +487,16 @@
       "description": "Task runner / simpler Make alternative written in Go",
       "install_id": "go-task",
       "license": "MIT",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "go-task-3.53.1",
       "pname": "go-task",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:43:40.144458Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.505088Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "3.53.1",
@@ -514,16 +517,16 @@
       "description": "Fast linters Runner for Go",
       "install_id": "golangci-lint",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "golangci-lint-2.15.0",
       "pname": "golangci-lint",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T05:47:49.954411Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T05:48:23.570983Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.15.0",
@@ -544,16 +547,16 @@
       "description": "Fast linters Runner for Go",
       "install_id": "golangci-lint",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "golangci-lint-2.15.0",
       "pname": "golangci-lint",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:15:07.207035Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:13:54.982895Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.15.0",
@@ -574,16 +577,16 @@
       "description": "Fast linters Runner for Go",
       "install_id": "golangci-lint",
       "license": "GPL-3.0-or-later",
-      "locked_url": "https://github.com/flox/nixpkgs?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=f13cc2263db2091fb4650f8029eb334455cbde33",
       "name": "golangci-lint-2.15.0",
       "pname": "golangci-lint",
-      "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "rev_count": 1133805,
-      "rev_date": "2026-12-01T01:18:00Z",
-      "scrape_date": "2026-12-03T06:43:40.145287Z",
+      "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "rev_count": 1137158,
+      "rev_date": "2026-12-06T07:15:29Z",
+      "scrape_date": "2026-12-10T06:42:10.505665Z",
       "stabilities": [
-        "staging",
-        "unstable"
+        "unstable",
+        "staging"
       ],
       "unfree": false,
       "version": "2.15.0",
@@ -599,12 +602,12 @@
     },
     {
       "install_id": "adl",
-      "locked-url": "github:inference-gateway/adl-cli/b281d3c6eea5e412162a0e91d3e5c1e6e8906c11?narHash=sha256-M04IZIFdBWk19Sml0vqYWFbv1DSHRs24U16FKCUbhuU%3D",
+      "locked-url": "github:inference-gateway/adl-cli/1cb8f176210fe7448e81da0bda335deeeadf8647?narHash=sha256-q%2BW%2BLxGZgpUwFyaaGHJUQ3EqgNuaT/X9Ewfz5ngeqDc%3D",
       "flake-description": "ADL CLI - Generate enterprise-ready A2A agents from YAML",
       "locked-flake-attr-path": "packages.aarch64-darwin.default",
-      "derivation": "/nix/store/2v6wrm8aadphvh706qhfnl7mq8sz9hlk-adl-0.68.11.drv",
+      "derivation": "/nix/store/6rp1m9l0155wswzidri2fszw8jsfhdzr-adl-0.68.13.drv",
       "outputs": {
-        "out": "/nix/store/1mldirj8nygl2si4libzzngxs2q0bam2-adl-0.68.11"
+        "out": "/nix/store/fw5gpp46jswyr41nka20wcszjdcmkd8s-adl-0.68.13"
       },
       "output-names": [
         "out"
@@ -615,9 +618,9 @@
       "requested-outputs-to-install": [],
       "package-system": "aarch64-darwin",
       "system": "aarch64-darwin",
-      "name": "adl-0.68.11",
+      "name": "adl-0.68.13",
       "pname": "adl",
-      "version": "0.68.11",
+      "version": "0.68.13",
       "description": "Generate enterprise-ready A2A agents from YAML Agent Definition Language files",
       "licenses": [
         "MIT"
@@ -628,12 +631,12 @@
     },
     {
       "install_id": "adl",
-      "locked-url": "github:inference-gateway/adl-cli/b281d3c6eea5e412162a0e91d3e5c1e6e8906c11?narHash=sha256-M04IZIFdBWk19Sml0vqYWFbv1DSHRs24U16FKCUbhuU%3D",
+      "locked-url": "github:inference-gateway/adl-cli/1cb8f176210fe7448e81da0bda335deeeadf8647?narHash=sha256-q%2BW%2BLxGZgpUwFyaaGHJUQ3EqgNuaT/X9Ewfz5ngeqDc%3D",
       "flake-description": "ADL CLI - Generate enterprise-ready A2A agents from YAML",
       "locked-flake-attr-path": "packages.aarch64-linux.default",
-      "derivation": "/nix/store/ry4as988dcxy6szsvn75ac19ld5a5im7-adl-0.68.11.drv",
+      "derivation": "/nix/store/n1pds6zn21k3cirzsg7pjh2661wxni9d-adl-0.68.13.drv",
       "outputs": {
-        "out": "/nix/store/gxc3bxajgww52a88va4xp3x8j9byhfmf-adl-0.68.11"
+        "out": "/nix/store/5cvjwvzk7r45izgsccpr246q127n7svh-adl-0.68.13"
       },
       "output-names": [
         "out"
@@ -644,9 +647,9 @@
       "requested-outputs-to-install": [],
       "package-system": "aarch64-linux",
       "system": "aarch64-linux",
-      "name": "adl-0.68.11",
+      "name": "adl-0.68.13",
       "pname": "adl",
-      "version": "0.68.11",
+      "version": "0.68.13",
       "description": "Generate enterprise-ready A2A agents from YAML Agent Definition Language files",
       "licenses": [
         "MIT"
@@ -657,12 +660,12 @@
     },
     {
       "install_id": "adl",
-      "locked-url": "github:inference-gateway/adl-cli/b281d3c6eea5e412162a0e91d3e5c1e6e8906c11?narHash=sha256-M04IZIFdBWk19Sml0vqYWFbv1DSHRs24U16FKCUbhuU%3D",
+      "locked-url": "github:inference-gateway/adl-cli/1cb8f176210fe7448e81da0bda335deeeadf8647?narHash=sha256-q%2BW%2BLxGZgpUwFyaaGHJUQ3EqgNuaT/X9Ewfz5ngeqDc%3D",
       "flake-description": "ADL CLI - Generate enterprise-ready A2A agents from YAML",
       "locked-flake-attr-path": "packages.x86_64-linux.default",
-      "derivation": "/nix/store/1ny3nvzij3pr4vlmpxmp7ws0vmkqjzmp-adl-0.68.11.drv",
+      "derivation": "/nix/store/xys04nhmq2q689npi0x3hm62wk4i80v7-adl-0.68.13.drv",
       "outputs": {
-        "out": "/nix/store/x2c7nyhb103lfrkvw42gd8g2sbkjj0gi-adl-0.68.11"
+        "out": "/nix/store/bq6andam54rclhfkhr8srzrr929kmy4r-adl-0.68.13"
       },
       "output-names": [
         "out"
@@ -673,9 +676,9 @@
       "requested-outputs-to-install": [],
       "package-system": "x86_64-linux",
       "system": "x86_64-linux",
-      "name": "adl-0.68.11",
+      "name": "adl-0.68.13",
       "pname": "adl",
-      "version": "0.68.11",
+      "version": "0.68.13",
       "description": "Generate enterprise-ready A2A agents from YAML Agent Definition Language files",
       "licenses": [
         "MIT"
@@ -686,12 +689,12 @@
     },
     {
       "install_id": "infer",
-      "locked-url": "github:inference-gateway/cli/c1b9ea729e812e9230ce7b9f5610627ec26391e4?narHash=sha256-VQxtBhDISwVi2ER65QqmFIcgkwS5WecJ7OMHX6qPbr8%3D",
+      "locked-url": "github:inference-gateway/cli/0af4b3bf51f7f1e10514e8e8ec727758247c9c6b?narHash=sha256-8pzBLlu4NHDei9BPImvPUFNrcsOC/nE685cSAlchKZQ%3D",
       "flake-description": "Inference Gateway CLI - infer",
       "locked-flake-attr-path": "packages.aarch64-darwin.default",
-      "derivation": "/nix/store/j4hh7q7qmi5a6fhd1f9l17mf41ma4qdn-infer-0.270.0.drv",
+      "derivation": "/nix/store/r6bcidn97b70r6jslvzz1ccp4kwjcilq-infer-0.275.1.drv",
       "outputs": {
-        "out": "/nix/store/6van6g0gd6yb06h114310di7biv13bw1-infer-0.270.0"
+        "out": "/nix/store/53rkan8nqz2gwm902gpib2wnh10by36c-infer-0.275.1"
       },
       "output-names": [
         "out"
@@ -702,9 +705,9 @@
       "requested-outputs-to-install": [],
       "package-system": "aarch64-darwin",
       "system": "aarch64-darwin",
-      "name": "infer-0.270.0",
+      "name": "infer-0.275.1",
       "pname": "infer",
-      "version": "0.270.0",
+      "version": "0.275.1",
       "description": "Command-line interface for the Inference Gateway - AI model interaction manager",
       "licenses": [
         "MIT"
@@ -715,12 +718,12 @@
     },
     {
       "install_id": "infer",
-      "locked-url": "github:inference-gateway/cli/c1b9ea729e812e9230ce7b9f5610627ec26391e4?narHash=sha256-VQxtBhDISwVi2ER65QqmFIcgkwS5WecJ7OMHX6qPbr8%3D",
+      "locked-url": "github:inference-gateway/cli/0af4b3bf51f7f1e10514e8e8ec727758247c9c6b?narHash=sha256-8pzBLlu4NHDei9BPImvPUFNrcsOC/nE685cSAlchKZQ%3D",
       "flake-description": "Inference Gateway CLI - infer",
       "locked-flake-attr-path": "packages.aarch64-linux.default",
-      "derivation": "/nix/store/qxgzdr9wjqda77jjahysa9l8f6h00dgl-infer-0.270.0.drv",
+      "derivation": "/nix/store/rw4zin4arfsa3jvj0mm8hsqr8j5yyfl7-infer-0.275.1.drv",
       "outputs": {
-        "out": "/nix/store/p2qaj15y4y5p6mlcsrqzl01hb770bvq1-infer-0.270.0"
+        "out": "/nix/store/3l5x6amalxxvya0v1d4bw093gwxiv6vr-infer-0.275.1"
       },
       "output-names": [
         "out"
@@ -731,9 +734,9 @@
       "requested-outputs-to-install": [],
       "package-system": "aarch64-linux",
       "system": "aarch64-linux",
-      "name": "infer-0.270.0",
+      "name": "infer-0.275.1",
       "pname": "infer",
-      "version": "0.270.0",
+      "version": "0.275.1",
       "description": "Command-line interface for the Inference Gateway - AI model interaction manager",
       "licenses": [
         "MIT"
@@ -744,12 +747,12 @@
     },
     {
       "install_id": "infer",
-      "locked-url": "github:inference-gateway/cli/c1b9ea729e812e9230ce7b9f5610627ec26391e4?narHash=sha256-VQxtBhDISwVi2ER65QqmFIcgkwS5WecJ7OMHX6qPbr8%3D",
+      "locked-url": "github:inference-gateway/cli/0af4b3bf51f7f1e10514e8e8ec727758247c9c6b?narHash=sha256-8pzBLlu4NHDei9BPImvPUFNrcsOC/nE685cSAlchKZQ%3D",
       "flake-description": "Inference Gateway CLI - infer",
       "locked-flake-attr-path": "packages.x86_64-linux.default",
-      "derivation": "/nix/store/6z9dfwp2g68yhwl6jgjhbgbxdfpk6jfs-infer-0.270.0.drv",
+      "derivation": "/nix/store/2nwvzbkrn4qfsp14h9allj64aymdxfvj-infer-0.275.1.drv",
       "outputs": {
-        "out": "/nix/store/x4n70v3w1vrdwy9cxk1smx5d00nnnpyf-infer-0.270.0"
+        "out": "/nix/store/l9jg8fgkq8i6jwzb5k6rcccidm9myp68-infer-0.275.1"
       },
       "output-names": [
         "out"
@@ -760,9 +763,9 @@
       "requested-outputs-to-install": [],
       "package-system": "x86_64-linux",
       "system": "x86_64-linux",
-      "name": "infer-0.270.0",
+      "name": "infer-0.275.1",
       "pname": "infer",
-      "version": "0.270.0",
+      "version": "0.275.1",
       "description": "Command-line interface for the Inference Gateway - AI model interaction manager",
       "licenses": [
         "MIT"
