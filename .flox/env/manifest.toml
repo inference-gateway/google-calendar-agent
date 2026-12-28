@@ -1,7 +1,7 @@
 schema-version = "1.19.0"
 
 [install]
-adl.flake = "github:inference-gateway/adl-cli/v0.68.14"
+adl.flake = "github:inference-gateway/adl-cli/v0.68.15"
 go.pkg-path = "go"
 go.version = "1.27.3"
 
@@ -18,14 +18,14 @@ git.version = "^2.56.1"
 git.pkg-group = "common"
 
 docker.pkg-path = "docker"
-docker.version = "^29.10.1"
+docker.version = "^29.10.2"
 docker.pkg-group = "common"
 
 claude-code.pkg-path = "claude-code"
-claude-code.version = "^2.1.345"
+claude-code.version = "^2.1.358"
 claude-code.pkg-group = "common"
 
-infer.flake = "github:inference-gateway/cli/v0.276.2"
+infer.flake = "github:inference-gateway/cli/v0.276.3"
 
 [hook]
 on-activate = '''
