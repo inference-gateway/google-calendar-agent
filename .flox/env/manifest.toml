@@ -1,7 +1,7 @@
 schema-version = "1.19.0"
 
 [install]
-adl.flake = "github:inference-gateway/adl-cli/v0.68.15"
+adl.flake = "github:inference-gateway/adl-cli/v0.68.16"
 go.pkg-path = "go"
 go.version = "1.27.3"
 
